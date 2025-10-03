@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Akanksh Sahu - Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet" />
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background: #000000;
+    color: #eee;
+    overflow-x: hidden;
+    user-select: none;
+  }
+  nav {
+    position: fixed;
+    top: 50%;
+    left: 24px;
+    transform: translateY(-50%);
+    width: 96px;
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(14px);
+    border-radius: 24px;
+    box-shadow: 0 14px 42px rgba(0,0,0,0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 0;
+    z-index: 10;
+  }
+  nav a {
+    width: 100%;
+    margin: 22px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8091d6;
+    transition: color 0.3s ease, transform 0.3s ease;
+    user-select: none;
+    border-radius: 24px;
+    padding: 0;
+  }
+  nav a svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
+  }
+  nav a:hover,
+  nav a.active {
+    color: #df84a4;
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 5px #df84a4);
+  }
+  nav a.back-button {
+    /* same style as other nav links */
+  }
+  nav a.back-button svg {
+    /* same svg style as others */
+  }
+  nav a.back-button:hover,
+  nav a.back-button.active {
+    color: #df84a4;
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 5px #df84a4);
+  }
+  main {
+    max-width: 720px;
+    width: calc(100% - 140px);
+    padding: 40px 24px;
+    margin: 50px auto;
+    text-align: left;
+    z-index: 10;
+    color: #ddd;
+  }
+  h1 {
+    margin-bottom: 24px;
+    font-weight: 900;
+    font-size: 4rem;
+    background: linear-gradient(45deg, #8091d6, #df84a4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  #pdf-viewer {
+    width: 100%;
+    height: 80vh;
+    border: 2px solid #8091d6;
+    border-radius: 14px;
+    box-shadow: 0 0 14px rgb(209 130 164 / 0.3);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="back-button" title="Back to Home" aria-label="Back to Home">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="#8091d6" xmlns="http://www.w3.org/2000/svg">
+      <path d="M13.83 19a1 1 0 0 1-.78-.37l-4.83-6a1 1 0 0 1 0-1.27l5-6a1 1 0 0 1 1.54 1.28L10.29 12l4.32 5.36a1 1 0 0 1-.78 1.64z"/>
+    </svg>
+  </a>
+  <a href="projects.html" title="Projects" aria-label="Projects">
+    <svg viewBox="0 0 512 512" width="30" height="30" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+      <g>
+        <path d="M104.426,139.813l83.563,83.781c14.344-13.766,26.781-25.703,36.109-34.672l-84.297-84.5l-10.313-45.719L54.27,12.985L33.629,33.642L12.988,54.282l45.719,75.219L104.426,139.813z"/>
+        <path d="M358.363,276.298L481.926,399.47c22.781,22.766,22.781,59.688,0,82.469c-22.781,22.766-59.688,22.766-82.469,0L275.895,358.767L358.363,276.298z"/>
+        <path d="M459.957,203.407c42.547-38.609,49.656-82.484,40.141-119.484c-0.281-2.938-0.984-5.406-3.547-7.25l-8.563-7.016c-1.484-1.391-3.484-2.063-5.484-1.875c-2.016,0.203-3.844,1.234-5.031,2.875l-49.25,64.031c-1.375,1.891-3.594,2.969-5.922,2.891l-17.875,1.313c-1.531-0.047-3.016-0.594-4.219-1.563l-34.531-29.266c-1.406-1.141-2.328-2.766-2.563-4.563l-2.141-16.188c-0.25-1.781,0.203-3.594,1.266-5.063l46.109-62.641c2.094-2.875,1.688-6.859-0.906-9.281l-11.188-8.75c-2.188-2.031-4.672-1.75-8.063-1.094c-31.844,6.281-86.219,37.125-100.016,79.75c-12.156,37.516-7.922,63.969-7.922,63.969c0,21.141-6.953,41.516-15.5,50.063L24.504,424.923c-0.469,0.422-0.922,0.859-1.375,1.313c-19.844,19.844-19.813,52.047-0.641,71.219s51.859,19.672,71.703-0.172c0.922-0.922,1.813-1.875,2.641-2.859l231.672-250.438C357.004,218.61,413.426,245.642,459.957,203.407z"/>
+      </g>
+    </svg>
+  </a>
+  <a href="resume.html" class="active" title="Resume" aria-label="Resume">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9 15H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M17.8284 6.82843C18.4065 7.40649 18.6955 7.69552 18.8478 8.06306C19 8.4306 19 8.83935 19 9.65685L19 17C19 18.8856 19 19.8284 18.4142 20.4142C17.8284 21 16.8856 21 15 21H9C7.11438 21 6.17157 21 5.58579 20.4142C5 19.8284 5 18.8856 5 17L5 7C5 5.11438 5 4.17157 5.58579 3.58579C6.17157 3 7.11438 3 9 3H12.3431C13.1606 3 13.5694 3 13.9369 3.15224C14.3045 3.30448 14.5935 3.59351 15.1716 4.17157L17.8284 6.82843Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <a href="contact.html" title="Contact" aria-label="Contact">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 11H8.01M12 11H12.01M16 11H16.01M21 20L17.6757 18.3378C17.4237 18.2118 17.2977 18.1488 17.1656 18.1044C17.0484 18.065 16.9277 18.0365 16.8052 18.0193C16.6672 18 16.5263 18 16.2446 18H6.2C5.07989 18 4.51984 18 4.09202 17.782C3.71569 17.5903 3.40973 17.2843 3.21799 16.908C3 16.4802 3 15.9201 3 14.8V7.2C3 6.07989 3 5.51984 3.21799 5.09202C3.40973 4.71569 3.71569 4.40973 4.09202 4.21799C4.51984 4 5.0799 4 6.2 4H17.8C18.9201 4 19.4802 4 19.908 4.21799C20.2843 4.40973 20.5903 4.71569 20.782 5.09202C21 5.51984 21 6.0799 21 7.2V20Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <a href="spotify.html" title="Spotify" aria-label="Spotify">
+    <svg width="30" height="30" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" stroke="none">
+      <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Dribbble-Light-Preview" transform="translate(-140.000000, -7479.000000)" fill="#8091d6"><g id="icons" transform="translate(56.000000, 160.000000)">
+          <path d="M99.915,7327.865 C96.692,7325.951 91.375,7325.775 88.297,7326.709 C87.803,7326.858 87.281,7326.58 87.131,7326.085 C86.981,7325.591 87.26,7325.069 87.754,7324.919 C91.287,7323.846 97.159,7324.053 100.87,7326.256 C101.314,7326.52 101.46,7327.094 101.196,7327.538 C100.934,7327.982 100.358,7328.129 99.915,7327.865 L99.915,7327.865 Z M99.81,7330.7 C99.584,7331.067 99.104,7331.182 98.737,7330.957 C96.05,7329.305 91.952,7328.827 88.773,7329.792 C88.36,7329.916 87.925,7329.684 87.8,7329.272 C87.676,7328.86 87.908,7328.425 88.32,7328.3 C91.951,7327.198 96.466,7327.732 99.553,7329.629 C99.92,7329.854 100.035,7330.334 99.81,7330.7 L99.81,7330.7 Z M98.586,7333.423 C98.406,7333.717 98.023,7333.81 97.729,7333.63 C95.381,7332.195 92.425,7331.871 88.944,7332.666 C88.609,7332.743 88.274,7332.533 88.198,7332.197 C88.121,7331.862 88.33,7331.528 88.667,7331.451 C92.476,7330.58 95.743,7330.955 98.379,7332.566 C98.673,7332.746 98.766,7333.129 98.586,7333.423 L98.586,7333.423 Z M94,7319 C88.477,7319 84,7323.477 84,7329 C84,7334.523 88.477,7339 94,7339 C99.523,7339 104,7334.523 104,7329 C104,7323.478 99.523,7319.001 94,7319.001 L94,7319 Z"></path>
+        </g></g></g>
+    </svg>
+  </a>
+
+</nav>
+
+<main>
+  <h1>Resume</h1>
+  <iframe id="pdf-viewer" src="Akanksh_Sahu_Resume.pdf" title="Akanksh Sahu Resume" frameborder="0" scrolling="auto"></iframe>
+</main>
+
+<style>
+  #pdf-viewer {
+    width: 100%;
+    height: 80vh;
+    border: 2px solid #8091d6;
+    border-radius: 14px;
+    box-shadow: 0 0 14px rgb(209 130 164 / 0.3);
+  }
+</style>
+
+</body>
+</html>
